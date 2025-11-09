@@ -79,4 +79,19 @@ Developed secure, research-oriented systems in **Python, C++, and Java** support
 
 ## 🌱 Current Focus
 
-- Explori
+- Exploring **AI-driven systems** and **predictive analytics**  
+- Expanding open-source work on **developer productivity tools**  
+- Advancing cloud-native design through **serverless architecture**
+
+---
+
+## 🤝 Connect with Me
+
+📫 **Email:** [stevenlee0722@outlook.com](mailto:stevenlee0722@outlook.com)  
+💼 **LinkedIn:** [linkedin.com/in/steven-lee-a576a3395](https://www.linkedin.com/in/steven-lee-a576a3395/)  
+🌍 **Location:** Brooklyn, IL, United States  
+
+---
+
+⭐ **Thanks for visiting my profile!**  
+If you found my work inspiring, feel free to connect or star a repo 🌟
